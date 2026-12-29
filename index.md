@@ -34,7 +34,7 @@ Bảng quyền của máy có thể ghi thêm vài quyền kỹ thuật của th
 
 Chỉ trong ba trường hợp:
 
-1. **Bạn bật tự lưu ra ngoài máy.** Bạn chọn một nơi lưu, thường là Google Drive của chính bạn. Từ đó, mỗi khi sổ thay đổi và bạn rời app, app ghi bản sao mới vào đúng file đó, thay bản cũ. App Drive nhận file rồi tự tải lên, theo chính sách của Google. Bản sao này có đủ tên và số tiền, không có mật khẩu, nên ai vào được nơi lưu thì đọc được. Chúng tôi không vào được. Bạn tắt được bất cứ lúc nào trong Cài đặt.
+1. **Bạn bật tự lưu ra ngoài máy.** Bạn chọn một nơi lưu, thường là Google Drive của chính bạn. Từ đó, mỗi khi sổ thay đổi và bạn rời app, app ghi bản sao mới vào đúng file đó, thay bản cũ. App Drive nhận file rồi tự tải lên, theo chính sách của Google. Bản sao này có đủ tên và số tiền, không có mật khẩu, nên ai vào được nơi lưu thì đọc được. Chúng tôi không vào được. Bạn có thể tắt bất cứ lúc nào. Vào Cài đặt, mở Tự lưu lên Google Drive rồi tắt Tự lưu ra ngoài máy.
 2. **Bạn tự gửi đi.** Bạn có thể gửi bản sao, trao sổ hoặc xuất ra Excel, rồi chọn app và người nhận. Từ lúc đó, dữ liệu theo chính sách của app bạn chọn, như Zalo, Google Drive hay email. File trao sổ luôn có mật khẩu. Bản sao thì bạn chọn có đặt mật khẩu hay không. File Excel không có mật khẩu, ai có file đều đọc được.
 3. **Android sao lưu hoặc chuyển máy.** Nếu máy đang bật sao lưu, Android có thể giữ một bản sổ và cài đặt của app trong tài khoản Google của bạn. Khi bạn chuyển sang máy mới, Android cũng có thể chép thẳng từ máy cũ. Việc này do Android và Google thực hiện theo chính sách của Google. Chúng tôi không truy cập được. Bạn tắt được sao lưu trong cài đặt của máy.
 
